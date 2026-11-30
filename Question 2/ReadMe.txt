@@ -1,0 +1,58 @@
+							~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+							Question 1 - Project 1 for ITGDA4-14
+							~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+How to Run
+----------
+
+1. Make sure you have Python 3 installed. 
+*If not installed use this link and select the latest version that will suit your computer: https://www.python.org/downloads/windows/ 
+	 
+2. Install dependencies by opening command shell (press windows key on keyboard, then type cmd and press enter, then copy and paste each, pressing enter before pasting the next one):
+
+
+pip install PyOpenGL PyOpenGL_accelerate
+
+pip install pygame
+
+
+3. Double click the file q1_display.py 
+			OR 
+   Right click the file q1_display.py and click open with and select Python
+
+4. Press F5 to Run the program if you open with IDLE (Python 3.313)
+
+
+Usage
+-----
+
+- Press the *1, 2, 3* to cycle between the cube, pyramid, and prism.
+- Only one model is shown at a time.
+- The model is centered, and the camera is set to view it properly.
+- Press *Esc* to quit the program.
+
+
+							~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+							Question 2 - Project 1 for ITGDA4-14
+							~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+Controls for Model Translation
+------------------------------
+
+- **Q**: Move the model up (positive Y axis).
+- **A**: Move the model down (negative Y axis).
+- **W**: Move the model left (negative X axis).
+- **S**: Move the model right (positive X axis).
+- **E**: Move the model forward (positive Z axis).
+- **D**: Move the model backward (negative Z axis).
+
+
+Usage
+-----
+
+- Press the *1, 2, 3* to cycle between the cube, pyramid, and prism.
+- Only one model is shown at a time.
+- The model is centered, and the camera is set to view it properly.
+- Press *Esc* to quit the program.
+
